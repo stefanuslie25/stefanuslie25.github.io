@@ -51,11 +51,27 @@
 	text-decoration: underline;
 }
 
+.tag {
+	color: #F43F5E;
+	font-weight: bold;
+}
+
+.par, .po1, .po2, .default {
+	font-style: normal;
+	margin-top: 15px;
+}
+
 .par { /* paragraf */
 	text-indent: 50px;
 	text-align: justify;
-	font-style: normal;
-	margin-top: 15px;
+}
+
+.po1 { /* paragraf */
+	text-indent: 50px;
+}
+
+.po2 { /* paragraf */
+	text-indent: 100px;
 }
 
 .infoL { /* garis pembatas */
@@ -81,6 +97,8 @@
     transition: font-size var(--animTime) var(--animType);
 	z-index: 2;
 }
+
+.video {justify-content: center;}
 
 .floating-button-container button {
 	font-size: 8px;

@@ -1,0 +1,55 @@
+body {
+	font-family: Arial, sans-serif;
+	text-align: center;
+	background-color: darkgrey;
+	padding: 20px;
+}
+
+button {
+	background-color: #F5F5DC;
+	border: 2px solid black;
+}
+
+button:hover:not(:disabled) {
+	box-shadow: 0 0 5px #FFED29;
+	background-color: #FFFAA0;
+	border: 2px solid #D4AF37;
+	color: #D4AF37;
+}
+
+.dangerBtn {
+	background-color: red;
+	border: 2px solid #880808;
+	color: #880808;
+}
+
+button:disabled {
+	opacity: 0.67;
+	cursor: not-allowed;
+	border: 2px solid rgba(0, 0, 0, 0.45);
+}
+
+button:disabled:hover {
+	opacity: 0.4;
+}
+
+.stack {
+	margin-top: 10px;
+	display: inline-flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+#log {
+	margin-top: 40px;
+	padding: 15px;
+	background: #222;
+	font-family: monospace;
+	max-width: 540px;
+	margin-inline: auto;
+	border-radius: 8px;
+	height: 220px;
+	overflow-y: auto;
+	text-align: left;
+	white-space: pre-line;
+}

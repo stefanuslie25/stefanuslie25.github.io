@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1, maximum-scale=1">
+	<title>From Scratch</title>
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+	<h1>From Scratch</h1>
+	<p>Saya membuat ini untuk mengetes pengetahuan saya.</p>
+	
+	<div id="record">Menang: 0 | Kalah: 0</div>
+	<div class="stack">
+		<div>
+			<button data-status="menang" data-delta="-10" onclick="ubahSkor('menang', -10)">-10</button>
+			<button data-status="menang" data-delta="-1" onclick="ubahSkor('menang', -1)">-1</button>
+				Menang                                  
+			<button data-status="menang" data-delta="1" onclick="ubahSkor('menang', +1)">+1</button>
+			<button data-status="menang" data-delta="10" onclick="ubahSkor('menang', +10)">+10</button>
+		</div>
+		<div>
+			<button data-status="kalah" data-delta="-10" onclick="ubahSkor('kalah', -10)">-10</button>
+			<button data-status="kalah" data-delta="-1" onclick="ubahSkor('kalah', -1)">-1</button>
+				Kalah
+			<button data-status="kalah" data-delta="1" onclick="ubahSkor('kalah', +1)">+1</button>
+			<button data-status="kalah" data-delta="10" onclick="ubahSkor('kalah', +10)">+10</button>
+		</div>
+		<div>
+			<button id="btn" disabled onclick="resetRekor(); log_resetRekor()">Reset Rekor</button>
+			<button disabled onclick="cekLocalStorage()">Check</button>
+			<button class="dangerBtn" disabled onclick="log_clearLocalStorage()">Clear Local Storage</button>
+		</div>
+	</div>
+	
+	<!-- Log Pertarungan -->
+	<div id="log"></div>
+	
+	<script src="js/script.js"></script>
+	<script src="js/log.js"></script>
+</body>
+</html>
